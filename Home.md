@@ -1,0 +1,44 @@
+## PSInetRCN Wiki
+
+Welcome to the PSInet Project Wiki! Here you can find basic information about **(1) our mission**, **(2) submission resources**, **(3) user resources**, and **(4) project updates**.   
+
+
+## (1) PSInet Mission 
+
+Established in 2023, PSInet is a NSF funded research coordinated network aimed at compiling a **global database of _time series_ water potential measurements in plants**. 
+
+Led by an international team of researchers, the main goal of PSInet is to **enable the pursuit of previously intractable questions about plant responses to drought and heat stress** by: 
+* **Promoting** consistent collection and interpretation of water potential measurements through shared protocols and best practices. 
+* **Creating** an open, global database for plant and soil time series that is harmonized with information available from other environmental observation networks.
+* **Supporting** synthetic end-use of the PSInet database to address pressing knowledge gaps.
+* **Fostering** a diverse and inclusive network to advance the careers of demographically and geographically diverse cohorts.
+* **Broadening** the impact of plant drought research through public outreach and early career training. 
+
+[Click here](https://psinetrcn.github.io/about.html) to learn more about the PSInet team, the goals, and origins of this research initiative.
+
+
+## (2) Data Submission
+
+### **Overview:**
+
+We are soliciting time series plant water potential measurements to build an open-access database (e.g. CC-By-4.0 license), including discrete measurements made with pressure chambers and continuous measurements enabled by psychrometers, tensiometers, and other emerging technologies.
+
+Our cyber infrastructure can house measurements of diverse plant species collected in ambient environments, experimentally manipulated/managed landscapes (e.g. through-fall displacement, irrigation, fertilization, etc.), and greenhouse/growth chamber studies. 
+**Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary data to fulfill the basic Data Requirements. 
+
+### **Submission Process:**
+
+Submitting water potential measurements to the PSInet databases is a two part process:
+1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html), designed to collect contact inforrmation, basic site-level information, and ancillary ecohydrologic data that may be available (Noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
+2. After the [Pre-Submission Survey](https://psinetrcn.github.io/submit.html) has been received, data providers will be contacted via email with detailed instructions about how to prepare raw data submission using an Excel template.
+
+
+
+
+
+## (4) Updates
+
+PSInet data collection will launch on XX-XX-XXXX.
+
+**Sharing data by XX-XX-XXXX will make you eligible to co-author a network-level data publication (up to two personnel per site) and will give you and your team members priority access to the entire database during a one-year embargo period prior to publication of the data paper.**  Data providers will additionally be given priority access to other network activities, including workshops, conference meet-ups, and some sites may find that sharing data opens the door to future synthesis projects.
+ 
