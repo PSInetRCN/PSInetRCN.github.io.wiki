@@ -1,7 +1,8 @@
 ## PSInetRCN Wiki
 
-Welcome to the PSInet Project Wiki! Here you can find basic information about **(1) our mission**, **(2) submission resources**, **(3) user resources**, and **(4) updates**.   
+Welcome to the PSInet Project Wiki! 
 
+Here you can find basic information about **(1) our mission**, **(2) submission resources**, **(3) user resources**, and **(4) updates**.   
 
 ## (1) PSInet Mission 
 
@@ -15,7 +16,6 @@ Led by an international team of researchers, the main goal of PSInet is to **ena
 * **Broadening** the impact of plant drought research through public outreach and early career training. 
 
 [Click here](https://psinetrcn.github.io/about.html) to learn more about the PSInet team, the goals, and origins of this research initiative.
-
 
 ## (2) Data Submission
 
