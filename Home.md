@@ -21,7 +21,9 @@ Led by an international team of researchers, the main goal of PSInet is to **ena
 
 ### **Overview:**
 
-We are soliciting time series plant water potential measurements to build an open-access database (e.g. CC-By-4.0 license), including discrete measurements made with pressure chambers and continuous measurements enabled by psychrometers, tensiometers, and other emerging technologies.
+We are soliciting time series plant water potential measurements with paired site-level meteorological data to build an open-access database (e.g. CC-By-4.0 license).
+
+We encourage plant water potential data from both discrete measurements made with pressure chambers and continuous measurements enabled by psychrometers, tensiometers, and other emerging technologies.
 
 Our cyber infrastructure can house measurements of diverse plant species collected in ambient environments, experimentally manipulated/managed landscapes (e.g. through-fall displacement, irrigation, fertilization, etc.), and greenhouse/growth chamber studies. 
 **Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary data to fulfill the basic Data Requirements. 
@@ -32,6 +34,7 @@ Submitting water potential measurements to the PSInet databases is a two part pr
 1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html), designed to collect contact inforrmation, basic site-level information, and ancillary ecohydrologic data that may be available (Noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
 2. After the [Pre-Submission Survey](https://psinetrcn.github.io/submit.html) has been received, data providers will be contacted via email with detailed instructions about how to prepare raw data submission using an Excel template.
 
+### **Submission Resources:**
 
 
 
