@@ -11,7 +11,7 @@ Please contact [______] for any further questions.
 ## Data Requirements
 
 **1. Ambient Environments** 
-|Variable| Requirement-level|Comment|
+|Variable| Requirement-level| Frequency|
 |---|----------|----------|
 |Plant water potential| **Required** |Discrete or Continuous|
 |Soil water content| Preferred |Discrete or Continuous|
@@ -25,7 +25,7 @@ Please contact [______] for any further questions.
 
 
 **2. Experimentally manipulated/managed landscapes** 
-|Variable| Requirement-level|Comment|
+|Variable| Requirement-level| Frequency|
 |---|----------|----------|
 |Plant water potential| **Required** |Discrete or Continuous|
 |Soil water content|  **Required**  |Discrete or Continuous|
@@ -39,7 +39,7 @@ Please contact [______] for any further questions.
 
 
 **3. Greenhouse/growth chamber studies** 
-|Variable| Requirement-level|Comment|
+|Variable| Requirement-level| Frequency|
 |---|----------|----------|
 |Plant water potential| **Required** |Discrete or Continuous|
 |Soil water content|  **Required**  |Discrete or Continuous|
