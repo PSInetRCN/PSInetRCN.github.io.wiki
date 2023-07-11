@@ -10,7 +10,7 @@ Established in 2023, [PSInet](https://psinetrcn.github.io/) is a NSF funded rese
 
 Led by an international team of researchers, the main goal of PSInet is to **enable the pursuit of previously intractable questions about plant responses to drought and heat stress** by: 
 * **Promoting** consistent collection and interpretation of water potential measurements through shared protocols and best practices. 
-* **Creating** an open, global database for plant and soil time series that is harmonized with information available from other environmental observation networks.
+* **Creating** an open, global database for plant water potential time series that is harmonized with information available from other environmental observation networks.
 * **Supporting** synthetic end-use of the PSInet database to address pressing knowledge gaps.
 * **Fostering** a diverse and inclusive network to advance the careers of demographically and geographically diverse cohorts.
 * **Broadening** the impact of plant drought research through public outreach and early career training. 
