@@ -37,7 +37,7 @@ Submitting data to PSInet is a two part process:
 ### **Submission Resources:**
 
 1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements).
-2. To clarify terms on submission format guidelines, provided here is a [Data Dictionary] for the Raw Data Submission Template.
+2. To clarify terms on submission format guidelines, provided here is a [Data Dictionary](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Data-Dictionary) for the Raw Data Submission Template.
 3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and answer contributor questions; check the datathons schedule [here].  
 
 ## (3) Data Use
