@@ -10,7 +10,7 @@ Established in 2023, [PSInet](https://psinetrcn.github.io/) is a NSF funded rese
 
 Led by an international team of researchers, the main goal of PSInet is to **enable the pursuit of previously intractable questions about plant responses to drought and heat stress** by: 
 * **Promoting** consistent collection and interpretation of water potential measurements through shared protocols and best practices. 
-* **Creating** an open, global database for plant water potential time series that is harmonized site-level meteorological data and information available from other environmental observation networks.
+* **Creating** an open, global database for plant water potential time series that harmonize site-level meteorological data and information available from other environmental observation networks.
 * **Supporting** synthetic end-use of the PSInet database to address pressing knowledge gaps.
 * **Fostering** a diverse and inclusive network to advance the careers of demographically and geographically diverse cohorts.
 * **Broadening** the impact of plant drought research through public outreach and early career training. 
@@ -25,20 +25,20 @@ We are soliciting time series plant water potential measurements with paired sit
 
 We encourage plant water potential data from both discrete measurements made with pressure chambers and continuous measurements enabled by psychrometers, tensiometers, and other emerging technologies.
 
-Our cyber infrastructure can house measurements of diverse plant species collected in ambient environments, experimentally manipulated/managed landscapes (e.g. through-fall displacement, irrigation, fertilization, etc.), and greenhouse/growth chamber studies. 
-**Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary data to fulfill the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements). 
+Our cyber infrastructure can house measurements of diverse plant species collected in (1) ambient environments, (2) experimentally manipulated/managed landscapes (e.g. through-fall displacement, irrigation, fertilization, etc.), and (3) greenhouse/growth chamber studies. 
+**Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary meteorological data to fulfill the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements). 
 
 ### **Submission Process:**
 
-Submitting water potential measurements to the PSInet database is a two part process:
-1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html), designed to collect contact information, basic site-level information, and ancillary ecohydrologic data that may be available (Noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
+Submitting data to PSInet is a two part process:
+1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html), designed to collect contact information, basic site-level information, and ancillary ecohydrologic data that may be available (noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
 2. After the [Pre-Submission Survey](https://psinetrcn.github.io/submit.html) has been received, data providers will be contacted via email with detailed instructions about how to prepare Raw Data Submission using an Excel template.
 
 ### **Submission Resources:**
 
 1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements).
 2. To clarify terms on and format guidelines, provided here is a [Pre-Submission Survey Data Dictionary] and a [Raw Data Submission Data Dictionary].
-3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and to answer contributor questions; check the datathons schedule [here].  
+3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and answer contributor questions; check the datathons schedule [here].  
 
 ## (3) Data Use
 
