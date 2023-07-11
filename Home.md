@@ -10,7 +10,7 @@ Established in 2023, [PSInet](https://psinetrcn.github.io/) is a NSF funded rese
 
 Led by an international team of researchers, the main goal of PSInet is to **enable the pursuit of previously intractable questions about plant responses to drought and heat stress** by: 
 * **Promoting** consistent collection and interpretation of water potential measurements through shared protocols and best practices. 
-* **Creating** an open, global database for plant water potential time series that is harmonized with information available from other environmental observation networks.
+* **Creating** an open, global database for plant water potential time series that is harmonized site-level meteorological data and information available from other environmental observation networks.
 * **Supporting** synthetic end-use of the PSInet database to address pressing knowledge gaps.
 * **Fostering** a diverse and inclusive network to advance the careers of demographically and geographically diverse cohorts.
 * **Broadening** the impact of plant drought research through public outreach and early career training. 
@@ -37,7 +37,7 @@ Submitting water potential measurements to the PSInet database is a two part pro
 ### **Submission Resources:**
 
 1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements).
-2. Provided here is a [Data Dictionary] to clarify terms on and format guidelines of the Pre-Submission Survey and Raw Data Submission Template.
+2. To clarify terms on and format guidelines, provided here is a [Pre-Submission Survey Data Dictionary] and a [Raw Data Submission Data Dictionary].
 3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and to answer contributor questions; check the datathons schedule [here].  
 
 ## (3) Data Use
