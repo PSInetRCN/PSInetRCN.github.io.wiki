@@ -46,8 +46,8 @@ Please contact [______] for any further questions.
 |Relative humidity|  **Required**  |Continuous|
 |Air Temperature| **Required**  |Continuous|
 |Vapor pressure deficit|  **Required**  |Continuous|
-|Photosynthetically active radiation (PPFD or PAR)| **Required** |Continuous - _See Note_|
-|Solar or net radiation| **Required** |Continuous - _See Note_|
+|Photosynthetically active radiation (PPFD or PAR)| **Required - _See Note_** |Continuous|
+|Solar or net radiation| **Required - _See Note_** |Continuous|
 |Windspeed| Preferred |Continuous|
 
 **Note**: Greenhouse/growth chamber submission still acceptable if only photosynthetically active radiation **OR** net radiation is available. 
