@@ -1,8 +1,8 @@
 ## PSInetRCN Wiki
 
-Welcome to the PSInet Project Wiki! 
+Welcome to the PSInetRCN Project Wiki! 
 
-Here you can find basic information about **(1) our mission**, **(2) submission resources**, **(3) user resources**, and **(4) updates**.   
+Here you can find basic information about **(1) our mission**, **(2) submission resources**, **(3) user resources**, and **(4) updates and opportunities**.   
 
 ## (1) PSInet Mission 
 
@@ -37,7 +37,7 @@ Submitting data to PSInet is a two part process:
 ### **Submission Resources:**
 
 1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements).
-2. To clarify terms on submission format guidelines, provided here is a [Raw Data Submission Data Dictionary].
+2. To clarify terms on submission format guidelines, provided here is a [Data Dictionary] for the Raw Data Submission Template.
 3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and answer contributor questions; check the datathons schedule [here].  
 
 ## (3) Data Use
@@ -45,10 +45,16 @@ Submitting data to PSInet is a two part process:
 _To be updated at a later date_
 
 
-## (4) Updates
+## (4) Updates and Opportunities
+
+### **Updates**
 
 _PSInet is in its alpha stage_; Data collection will launch on XX-XX-XXXX.
 
 **Sharing data by XX-XX-XXXX will make data providers eligible to co-author a network-level data publication (up to two personnel per site) and will give you and your team members priority access to the entire database during a one-year embargo period prior to publication of the data paper.**  Data providers will additionally be given priority access to other network activities, including workshops, conference meet-ups, and some sites may find that sharing data opens the door to future synthesis projects.
 
-** User resources will be updated at a later date. 
+### **Opportunities**
+
+PSInet hosts/sponsors a variety of events aimed to foster discussion, collaboration, and training.
+
+See upcoming PSInet events (in-person and/or virtual) on our [event announcement page](https://psinetrcn.github.io/trainings.html).
