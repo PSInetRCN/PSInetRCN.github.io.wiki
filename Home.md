@@ -26,7 +26,7 @@ We are soliciting time series plant water potential measurements with paired sit
 We encourage plant water potential data from both discrete measurements made with pressure chambers and continuous measurements enabled by psychrometers, tensiometers, and other emerging technologies.
 
 Our cyber infrastructure can house measurements of diverse plant species collected in ambient environments, experimentally manipulated/managed landscapes (e.g. through-fall displacement, irrigation, fertilization, etc.), and greenhouse/growth chamber studies. 
-**Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary data to fulfill the [Basic Data Requirements]. 
+**Note:** measurements collected under non-ambient conditions (e.g., greenhouse/growth chamber studies) may require more ancillary data to fulfill the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements). 
 
 ### **Submission Process:**
 
@@ -36,7 +36,7 @@ Submitting water potential measurements to the PSInet database is a two part pro
 
 ### **Submission Resources:**
 
-1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements].
+1. We invite submissions from the ecohydrology community world-wide. However, we recommend checking the [Basic Data Requirements](https://github.com/PSInetRCN/PSInetRCN.github.io/wiki/Basic-Data-Requirements).
 2. Provided here is a [Data Dictionary] to clarify terms on and format guidelines of the Pre-Submission Survey and Raw Data Submission Template.
 3. PSInet will also be holding online help sessions ('datathons') to provide additional instructions and to answer contributor questions; check the datathons schedule [here].  
 
