@@ -47,9 +47,7 @@ _To be updated at a later date_
 
 ## (4) Updates
 
-_PSInet is in its alpha stage._
-
-Data collection will launch on XX-XX-XXXX.
+_PSInet is in its alpha stage_; Data collection will launch on XX-XX-XXXX.
 
 **Sharing data by XX-XX-XXXX will make data providers eligible to co-author a network-level data publication (up to two personnel per site) and will give you and your team members priority access to the entire database during a one-year embargo period prior to publication of the data paper.**  Data providers will additionally be given priority access to other network activities, including workshops, conference meet-ups, and some sites may find that sharing data opens the door to future synthesis projects.
 
