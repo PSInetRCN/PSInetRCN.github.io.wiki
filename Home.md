@@ -31,7 +31,7 @@ Our cyber infrastructure can house measurements of diverse plant species collect
 ### **Submission Process:**
 
 Submitting data to PSInet is a two part process:
-1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html), designed to collect contact information, basic site-level information, and ancillary ecohydrologic data that may be available (noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
+1. Data providers will first submit a short (~15min) [Pre-Submission Survey](https://psinetrcn.github.io/submit.html#pre-submission-survey), designed to collect contact information, basic site-level information, and ancillary ecohydrologic data that may be available (noting that PSInet is not actively collecting ancillary ecohydrologic data, but we are interested in knowing whether other data are available to support future synthesis projects). 
 2. After the Pre-Submission Survey has been received, data providers will be contacted via email with detailed instructions about how to prepare Raw Data Submission using an Excel template.
 
 ### **Submission Resources:**
